@@ -49,6 +49,7 @@ export default madhav; // ⭐ star a repo if this compiled in your head
 | Project | What it does |
 | :--- | :--- |
 | [Rumourtown](https://github.com/Maddy824/Rumourtown) | A town of 36 villagers. Write a rumour, follow it through friendships and grudges, and see why each villager believes it. [Play it](https://rumourtown.dev). |
+| [slmos-delegation](https://github.com/Maddy824/slmos-delegation) | How far may a phone assistant go on "book it if a slot is free"? A study with 17 people, plus the paper, tests, data and a demo you can open in a browser. [Paper on arXiv](https://arxiv.org/abs/2612.17008). |
 | [oracle-autopsy](https://github.com/Maddy824/oracle-autopsy) | An honest strategy tester for the Indian stock market, built after my old bot turned ₹10,000 into ₹1,60,000 on a market that never moved. Paper buy/sell alerts included. |
 | [ai-infra-generator](https://github.com/Maddy824/ai-infra-generator) | Point it at a repo and it generates Docker, Compose, Kubernetes, Helm, Terraform and CI/CD configs. Works offline. |
 | [invi](https://github.com/Maddy824/invi) | Collects public YouTube, Instagram and X posts into JSON or CSV, with engagement and sentiment analytics. |
